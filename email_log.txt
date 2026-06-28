@@ -1,0 +1,19 @@
+[2026-06-28 21:31:58] URGENT_SLACK_ALERT_SENT | FROM: ceo@bigclient.com | SUBJECT: URGENT: Contract expires Friday
+[2026-06-28 21:31:58] FORWARDED_TO_ACCOUNTS | FROM: billing@vendor.com | SUBJECT: Invoice #1042 - Payment Due
+[2026-06-28 21:31:58] ADDED_TO_CRM_QUEUE | FROM: lead@startup.io | SUBJECT: Interested in your services
+[2026-06-28 21:31:58] URGENT_SLACK_ALERT_SENT | FROM: ceo@bigclient.com | SUBJECT: URGENT: Contract expires Friday
+[2026-06-28 21:31:58] FORWARDED_TO_ACCOUNTS | FROM: billing@vendor.com | SUBJECT: Invoice #1042 - Payment Due
+[2026-06-28 21:31:58] ADDED_TO_CRM_QUEUE | FROM: lead@startup.io | SUBJECT: Interested in your services
+[2026-06-28 21:34:22] URGENT_SLACK_ALERT_SENT | FROM: ceo@bigclient.com | SUBJECT: URGENT: Contract expires Friday
+[2026-06-28 21:34:22] FORWARDED_TO_ACCOUNTS | FROM: billing@vendor.com | SUBJECT: Invoice #1042 - Payment Due
+[2026-06-28 21:34:22] ADDED_TO_CRM_QUEUE | FROM: lead@startup.io | SUBJECT: Interested in your services
+[2026-06-28 21:34:22] URGENT_SLACK_ALERT_SENT | FROM: ceo@bigclient.com | SUBJECT: URGENT: Contract expires Friday
+[2026-06-28 21:34:22] FORWARDED_TO_ACCOUNTS | FROM: billing@vendor.com | SUBJECT: Invoice #1042 - Payment Due
+[2026-06-28 21:34:22] ADDED_TO_CRM_QUEUE | FROM: lead@startup.io | SUBJECT: Interested in your services
+[2026-06-28 21:49:35] QUEUED_FOR_REVIEW | FROM: Internshala <student@internshala.com> | SUBJECT: 11+ new opportunities for 'Python/Django' role
+[2026-06-28 21:49:35] QUEUED_FOR_REVIEW | FROM: Internshala <student@updates.internshala.com> | SUBJECT: Update: Vanshika, Reliance is hiring interns | Confirm your application
+[2026-06-28 21:49:41] QUEUED_FOR_REVIEW | FROM: Internshala <student@internshala.com> | SUBJECT: 11+ new opportunities for 'Python/Django' role
+[2026-06-28 21:49:41] QUEUED_FOR_REVIEW | FROM: Internshala <student@updates.internshala.com> | SUBJECT: Update: Vanshika, Reliance is hiring interns | Confirm your application
+[2026-06-28 21:49:41] QUEUED_FOR_REVIEW | FROM: Getujobs <hello@getujobs.com> | SUBJECT: Top Recruiters Are Hiring Now
+[2026-06-28 21:49:41] QUEUED_FOR_REVIEW | FROM: The Better India via LinkedIn <newsletters-noreply@linkedin.com> | SUBJECT: What’s Good, India? | The Climate Solutions Hidden In Plain Sight
+[2026-06-28 21:49:41] QUEUED_FOR_REVIEW | FROM: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> | SUBJECT: Java Full Stack with React JS Architect  at Tata Consultancy Services
